@@ -4,6 +4,7 @@ import "./App.css";
 // import { TodoState } from "./components/ToDo/TodoState";
 import { TodoReducer } from "./components/ToDo/TodoReducer";
 import { UserList } from "./components/UserList";
+import { MultiStepForm } from "./components/MultiStepForm/MultiStepForm";
 // import { Header } from "./components/Header/Header";
 // import { Main } from "./components/mainC/Main"
 // import { ThemeContext } from "./context/ThemeContext";
@@ -93,6 +94,7 @@ function App() {
         {/* <ContextApiEx /> */}
         {/* <Accordion /> */}
         {/* <SignupForm /> */}
+        <MultiStepForm />
       </div>
 
       {/* <Counter />
@@ -111,8 +113,8 @@ function App() {
         <Main />
       </AuthContext.Provider> */}
       {/* <TodoState /> */}
-      <TodoReducer />
-      <UserList />
+      {/* <TodoReducer />
+      <UserList /> */}
     </>
   );
 }
