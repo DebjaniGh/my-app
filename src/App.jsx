@@ -2,9 +2,13 @@ import { useState } from "react";
 import "./App.css";
 // import { MyAlert } from "./components/MyAlert/MyAlert";
 // import { TodoState } from "./components/ToDo/TodoState";
-import { TodoReducer } from "./components/ToDo/TodoReducer";
-import { UserList } from "./components/UserList";
-import { MultiStepForm } from "./components/MultiStepForm/MultiStepForm";
+//import { TodoReducer } from "./components/ToDo/TodoReducer";
+//import { UserList } from "./components/UserList";
+import { Products } from "./components/ShoppingCart/Products";
+import { ToastProvider } from "./components/NotificationSystem/ToastProvider";
+import { CartProvider } from "./components/ShoppingCart/CartProvider";
+import { Cart } from "./components/ShoppingCart/Cart";
+// import { MultiStepForm } from "./components/MultiStepForm/MultiStepForm";
 // import { Header } from "./components/Header/Header";
 // import { Main } from "./components/mainC/Main"
 // import { ThemeContext } from "./context/ThemeContext";
@@ -22,7 +26,7 @@ import { MultiStepForm } from "./components/MultiStepForm/MultiStepForm";
 // import { increment, decrement, incrementByAmount } from "./state/counterSlice";
 //import { Tabs } from "./components/Tabs/Tabs";
 // import { ControlledContactForm } from "./components/ControlledContactForm/ControlledContactForm";
-// import { InfiniteScrollList } from "./components/InfiniteScroll/InfiniteScrollList";
+//import { InfiniteScrollList } from "./components/InfiniteScroll/InfiniteScrollList";
 // import { ContextApiEx } from "./components/ContextApiEx";
 // import { Accordion } from "./components/Accordion/Accordion";
 // import { SignupForm } from "./components/SignupForm/SignupForm";
@@ -94,7 +98,13 @@ function App() {
         {/* <ContextApiEx /> */}
         {/* <Accordion /> */}
         {/* <SignupForm /> */}
-        <MultiStepForm />
+        {/* <MultiStepForm /> */}
+        <ToastProvider>
+          <CartProvider>
+            <Products />
+            <Cart />
+          </CartProvider>
+        </ToastProvider>
       </div>
 
       {/* <Counter />
