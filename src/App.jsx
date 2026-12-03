@@ -8,6 +8,7 @@ import { Products } from "./components/ShoppingCart/Products";
 import { ToastProvider } from "./components/NotificationSystem/ToastProvider";
 import { CartProvider } from "./components/ShoppingCart/CartProvider";
 import { Cart } from "./components/ShoppingCart/Cart";
+import { CommentThread } from "./components/CommentThread/CommentThread";
 // import { MultiStepForm } from "./components/MultiStepForm/MultiStepForm";
 // import { Header } from "./components/Header/Header";
 // import { Main } from "./components/mainC/Main"
@@ -99,12 +100,13 @@ function App() {
         {/* <Accordion /> */}
         {/* <SignupForm /> */}
         {/* <MultiStepForm /> */}
-        <ToastProvider>
+        {/* <ToastProvider>
           <CartProvider>
             <Products />
             <Cart />
           </CartProvider>
-        </ToastProvider>
+        </ToastProvider> */}
+        <CommentThread />
       </div>
 
       {/* <Counter />
